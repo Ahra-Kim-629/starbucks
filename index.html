@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Starbucks Coffee Korea</title>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Starbucks" />
+  <meta property="og:title" content="Starbucks Coffee Korea" />
+  <meta property="og:description" content="Starbucks is the world's largest multinational coffeehouse chain, operating a total of 23,187 stores across 64 countries." />
+  <meta property="og:image" content="./images/starbucks_seo.jpg" />
+  <meta property="og:url" content="https://starbucks.co.kr" />
+
+  <meta property="twitter:card" content="summary" />
+  <meta property="twitter:site" content="Starbucks" />
+  <meta property="twitter:title" content="Starbucks Coffee Korea" />
+  <meta property="twitter:description" content="Starbucks is the world's largest multinational coffeehouse chain, operating a total of 23,187 stores across 64 countries." />
+  <meta property="twitter:image" content="./images/starbucks_seo.jpg" />
+  <meta property="twitter:url" content="https://starbucks.co.kr" />
+
+  <link rel="icon" href="./favicon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+  <link rel="stylesheet" href="./css/main.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js" integrity="sha512-WFN04846sdKMIP5LKNphMaWzU7YpMyCU245etK3g/2ARYbPK9Ub18eG+ljU96qKRCWh+quCY7yefSmlkQw1ANQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+  <!--GSAP & ScrollToPlugin-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/gsap.min.js" integrity="sha512-IQLehpLoVS4fNzl7IfH8Iowfm5+RiMGtHykgZJl9AWMgqx0AmJ6cRWcB+GaGVtIsnC4voMfm8f2vwtY+6oPjpQ==" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/ScrollToPlugin.min.js" integrity="sha512-nTHzMQK7lwWt8nL4KF6DhwLHluv6dVq/hNnj2PBN0xMl2KaMm1PM02csx57mmToPAodHmPsipoERRNn4pG7f+Q==" crossorigin="anonymous"></script>
+
+  <!-- SWIPER -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper@6.8.4/swiper-bundle.min.css" />
+  <script src="https://unpkg.com/swiper@6.8.4/swiper-bundle.min.js"></script>
+
+  <!--ScrollMagic-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
+  
+  <!--Lodash-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.20/lodash.min.js" integrity="sha512-90vH1Z83AJY9DmlWa8WkjkV79yfS2n2Oxhsi2dZbIv0nC4E6m5AbH8Nh156kkM7JePmqD6tcZsfad1ueoaovww==" crossorigin="anonymous"></script>
+  
+  <script defer src="./js/youtube.js"></script>
+  <script defer src="./js/main.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="inner">
+
+      <a href="/" class="logo">
+        <img src="./images/starbucks_logo.png" alt="STARBUCKS">
+      </a>
+
+      <div class="sub-menu">
+        <ul class="menu">
+          <li>
+            <a href="/signin">Sign In</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">My Starbucks</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Customer Service & Ideas</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Find a Store</a>
+          </li>
+        </ul>
+        <div class="search">
+          <input type="text" />
+          <div class="material-icons">search</div>
+        </div>
+      </div>
+
+      <ul class="main-menu">
+        <li class="item">
+          <div class="item__name">COFFEE</div>
+          <div class="item__contents">
+            <div class="contents__menu">
+              <ul class="inner">
+                <li>
+                  <h4>Coffee</h4>
+                  <ul>
+                    <li>Starbucks Whole Bean</li>
+                    <li>Starbucks VIA</li>
+                    <li>Starbucks Origami</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Espresso Beverages</h4>
+                  <ul>
+                    <li>Doppio</li>
+                    <li>Espresso Macchiato</li>
+                    <li>Americano</li>
+                    <li>Macchiato</li>
+                    <li>Cappuccino</li>
+                    <li>Latte</li>
+                    <li>Mocha</li>
+                    <li>Ristretto Bianco</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Coffee Stories</h4>
+                  <ul>
+                    <li>Starbucks Roast Spectrum</li>
+                    <li>Finest Arabica Beans</li>
+                    <li>From Bean to Cup</li>
+                    <li>Clover&reg; Brewing System</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Ways to Enjoy the Best Coffee</h4>
+                  <ul>
+                    <li>Coffee Press</li>
+                    <li>Pour Over</li>
+                    <li>Iced Pour Over</li>
+                    <li>Coffee Maker</li>
+                    <li>Enjoy at Reserve Stores</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="contents__texture">
+              <div class="inner">
+                <h4>Find Your Perfect Coffee</h4>
+                <p>Starbucks will help you find the coffee that suits you best.</p>
+                <h4>How to Enjoy the Best Coffee</h4>
+                <p>Enjoy a variety of rich coffee flavors in different ways.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="item__name">MENU</div>
+          <div class="item__contents">
+            <div class="contents__menu">
+              <ul class="inner">
+                <li>
+                  <h4>Beverages</h4>
+                  <ul>
+                    <li>Cold Brew</li>
+                    <li>Brewed Coffee</li>
+                    <li>Espresso</li>
+                    <li>Frappuccino</li>
+                    <li>Blended Beverages</li>
+                    <li>Starbucks Fizzio</li>
+                    <li>Tea (Teavana)</li>
+                    <li>Other Handcrafted Beverages</li>
+                    <li>Starbucks Juice (Bottled)</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Food</h4>
+                  <ul>
+                    <li>Bakery</li>
+                    <li>Cakes</li>
+                    <li>Sandwiches & Salads</li>
+                    <li>Hot Food</li>
+                    <li>Fruit & Yogurt</li>
+                    <li>Snacks & Mini Desserts</li>
+                    <li>Ice Cream</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Merchandise</h4>
+                  <ul>
+                    <li>Mugs</li>
+                    <li>Glasses</li>
+                    <li>Plastic Tumblers</li>
+                    <li>Stainless Steel Tumblers</li>
+                    <li>Thermos Bottles</li>
+                    <li>Accessories</li>
+                    <li>Coffee Equipment</li>
+                    <li>Packaged Tea (Teavana)</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Cards</h4>
+                  <ul>
+                    <li>Physical Cards</li>
+                    <li>e-Gift Cards</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Menu Stories</h4>
+                  <ul>
+                    <li>Cold Brew</li>
+                    <li>Starbucks Teavana</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="contents__texture">
+              <div class="inner">
+                <h4 class="new">Starbucks Teavana</h4>
+                <p>Discover new flavors and aromas of tea made with unique tea leaves and spices.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="item__name">STORE</div>
+          <div class="item__contents">
+            <div class="contents__menu">
+              <ul class="inner">
+                <li>
+                  <h4>Find a Store</h4>
+                  <ul>
+                    <li>Quick Search</li>
+                    <li>Regional Search</li>
+                    <li>My Stores</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Store Stories</h4>
+                  <ul>
+                    <li>Cheongdam Star</li>
+                    <li>Teavana Inspired Store</li>
+                    <li>Famille Park</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="contents__texture">
+              <div class="inner">
+                <h4>Find a Store</h4>
+                <p>Find your nearest store quickly and easily.</p>
+                <h4 class="new">Cheongdam Star</h4>
+                <p>Visit our 1,000th store, Cheongdam Star.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="item__name">RESPONSIBILITY</div>
+          <div class="item__contents">
+            <div class="contents__menu">
+              <ul class="inner">
+                <li>
+                  <h4>Community Engagement</h4>
+                  <ul>
+                    <li>Hope Delivery Campaign</li>
+                    <li>Talent Donation Cafe News</li>
+                    <li>Community Store</li>
+                    <li>Youth Talent Development</li>
+                    <li>Support Local Farmers</li>
+                    <li>Preserving Our Culture</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Environmental Initiatives</h4>
+                  <ul>
+                    <li>Reducing Environmental Footprint</li>
+                    <li>Stores Without Disposable Cups</li>
+                    <li>Recycling Coffee Grounds</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Ethical Sourcing</h4>
+                  <ul>
+                    <li>Ethical Coffee Sourcing</li>
+                    <li>Fair Trade Certification</li>
+                    <li>Support for Coffee Farmers</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Global Social Impact</h4>
+                  <ul>
+                    <li>Ethical Management Report</li>
+                    <li>Starbucks Foundation</li>
+                    <li>Global Month of Service</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="contents__texture">
+              <div class="inner">
+                <h4>Recycling Coffee Grounds</h4>
+                <p>Try recycling Starbucks coffee grounds.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="item__name">MY STARBUCKS REWARDS</div>
+          <div class="item__contents">
+            <div class="contents__menu">
+              <ul class="inner">
+                <li>
+                  <h4>My Starbucks Rewards</h4>
+                  <ul>
+                    <li>Introduction</li>
+                    <li>Membership Levels & Benefits</li>
+                    <li>Star Rewards</li>
+                    <li>FAQs</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Starbucks Cards</h4>
+                  <ul>
+                    <li>About Starbucks Cards</li>
+                    <li>Card Gallery</li>
+                    <li>Registration & Inquiry</li>
+                    <li>Recharge & Usage</li>
+                    <li>Report Lost / Request Refund</li>
+                    <li>FAQs</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Starbucks Card e-Gift</h4>
+                  <ul>
+                    <li>About e-Gift</li>
+                    <li>Usage Guide</li>
+                    <li>Send as Gift</li>
+                    <li>FAQs</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="contents__texture">
+              <div class="inner">
+                <h4>Register Your Starbucks Card</h4>
+                <p>Register your card to enjoy reward services and check your usage history.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="item__name">WHAT'S NEW</div>
+          <div class="item__contents">
+            <div class="contents__menu">
+              <ul class="inner">
+                <li>
+                  <h4>Promotions & Events</h4>
+                  <ul>
+                    <li>All</li>
+                    <li>Starbucks Cards</li>
+                    <li>My Starbucks Rewards</li>
+                    <li>Online</li>
+                    <li>2017 Starbucks Planner</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>News</h4>
+                  <ul>
+                    <li>All</li>
+                    <li>Product Launch</li>
+                    <li>Starbucks Culture</li>
+                    <li>Social Contribution</li>
+                    <li>New Card Release</li>
+                  </ul>
+                </li>
+                <li>
+                  <h4>Store Events</h4>
+                  <ul>
+                    <li>Regular Stores</li>
+                    <li>New Stores</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="contents__texture">
+              <div class="inner">
+                <h4>Store Events</h4>
+                <p>Check out our store event information.</p>
+                <h4>Social Starbucks</h4>
+                <p>Connect with Starbucks through various SNS channels!</p>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+    </div>
+    <div class="badges">
+      <div class="badge">
+        <img src="./images/badge1.jpg" alt="Badge" />
+      </div>
+      <div class="badge">
+        <img src="./images/badge2.jpg" alt="Badge" />
+      </div>
+    </div>
+  </header>
+
+  <!-- VISUAL -->
+  <section class="visual">
+    <div class="inner">
+
+    <div class="title fade-in">
+      <img src="./images/visual_title.png" alt="STARBUCKS DELIGHTFUL START TO THE YEARS" />
+      <a href="javascript:void(0)" class="btn btn--brown">Learn more</a>
+    </div>
+    <div class="fade-in">
+      <img src="./images/visual_cup1.png" alt="new OATMEAL LATTE" class="cup1 image" />
+      <img src="./images/visual_cup1_text.png" alt="OATMEAL LATTE" class="cup1 text" />
+    </div>
+    <div class="fade-in">
+      <img src="./images/visual_cup2.png" alt="new STARBUCKS CARAMEL CRUMBLE MOCHA" class="cup2 image" />
+      <img src="./images/visual_cup2_text.png" alt="STARBUCKS CARAMEL CRUMBLE MOCHA" class="cup2 text" />
+    </div>
+    <div class="fade-in">
+      <img src="./images/visual_spoon.png" alt="Spoon" class="spoon" />
+    </div>
+    </div>
+  </section>
+
+
+  <!-- NOTICE -->
+  <section class="notice">
+
+    <div class="notice-line">
+      <div class="bg-left"></div>
+      <div class="bg-right"></div>
+      <div class="inner">
+
+        <div class="inner__left">
+          <h2>Notice</h2>
+          <div class="swiper-container">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <a href="javascript:void(0)">Notice of Starbucks Store Hours Change for Christmas & Year-End Holidays</a>
+              </div>
+              <div class="swiper-slide">
+                <a href="javascript:void(0)">[Winner Announcement] 2021 Starbucks Planner Receipt Event</a>
+              </div>
+              <div class="swiper-slide">
+                <a href="javascript:void(0)">Notice: Starbucks Coffee Korea Application Version Update</a>
+              </div>
+              <div class="swiper-slide">
+                <a href="javascript:void(0)">[Winner Announcement] New Year e-Receipt Event</a>
+              </div>
+            </div>
+          </div>
+          <a href="javescript:void(0)" class="notice-line__more">
+            <div class="material-icons">add_circle</div>
+          </a>
+        </div>
+        <div class="inner__right">
+          <h2>Starbucks Promotions</h2>
+          <div class="toggle-promotion">
+            <div class="material-icons">upload</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="promotion">
+      <div class="swiper-container">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="./images/promotion_slide1.jpg" alt="Star the New Year 2021 with Starbucks - joyful and full of energy!" />
+            <a href="javascript:void(0)" class="btn">Learn more</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/promotion_slide2.jpg" alt="Star the New Year 2021 with Starbucks - joyful and full of energy!" />
+            <a href="javascript:void(0)" class="btn">Learn more</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/promotion_slide3.jpg" alt="Star the New Year 2021 with Starbucks - joyful and full of energy!" />
+            <a href="javascript:void(0)" class="btn">Learn more</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/promotion_slide4.jpg" alt="Star the New Year 2021 with Starbucks - joyful and full of energy!" />
+            <a href="javascript:void(0)" class="btn">Learn more</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/promotion_slide5.jpg" alt="Star the New Year 2021 with Starbucks - joyful and full of energy!" />
+            <a href="javascript:void(0)" class="btn">Learn more</a>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-prev">
+        <div class="material-icons">arrow_back</div>
+      </div>
+      <div class="swiper-next">
+        <div class="material-icons">arrow_forward</div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- REWARDS -->
+  <section class="rewards">
+    <div class="bg-left"></div>
+    <div class="bg-right"></div>
+    <div class="inner">
+
+      <div class="btn-group">
+        <div class="btn btn--reverse sign-up">Sign Up</div>
+        <div class="btn sign-in">Log In</div>
+        <div class="btn gift">Send e-Gift</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- YOUTUBE VIDEO -->
+  <section class="youtube">
+    <div class="youtube__area">
+      <div id="player"></div>
+    </div>
+    <div class="youtube__cover"></div>
+    <div class="inner">
+
+      <img src="./images/floating1.png" alt="Icon" class="floating floating1" />
+      <img src="./images/floating2.png" alt="Icon" class="floating floating2" />
+
+    </div>
+  </section>
+
+
+  <!-- SEASON PRODUCT -->
+   <section class="season-product scroll-spy">
+    <div class="inner">
+
+      <img src="./images/floating3.png" alt="Icon" class="floating floating3" />
+      <img src="./images/season_product_image.png" alt="" class="product back-to-position to-right delay-0" />
+
+      <div class="text-group">
+        <img src="./images/season_product_text1.png" alt="" class="title back-to-position to-left delay-1" />
+        <img src="./images/season_product_text2.png" alt="" class="description back to-left delay-2" />
+        <div class="more back-to-position to-left delay-3">
+          <a href="javascript:void(0)" class="btn">Learn more</a>
+        </div>
+      </div>
+
+    </div>
+   </section>
+
+
+   <!-- RESERVE COFFEE -->
+    <section class="reserve-coffee scroll-spy">
+      <div class="inner">
+
+        <img src="./images/reserve_logo.png" alt="" class="reserve-logo back-to-position to-right delay-0" />
+
+        <div class="text-group">
+          <img src="./images/reserve_text.png" alt="" class="description back-to-position to-right delay-1" />
+          <div class="more back-to-position to-right delay-2">
+            <a href="javascript:void(0)" class="btn btn--gold">Learn more</a>
+          </div>
+        </div>
+
+        <img src="./images/reserve_image.png" alt="" class="product back-to-position to-left delay-3" />
+
+      </div>
+    </section>
+
+
+    <!-- PICK YOUR FAVORITE -->
+     <section class="pick-your-favorite scroll-spy">
+      <div class="inner">
+
+        <div class="text-group">
+          <img src="./images/favorite_text1.png" alt="" class="title back-to-position to-right delay-0" />
+          <img src="./images/favorite_text2.png" alt="" class="description back-to-position to-right delay-1" />
+          <div class="more back-to-position to-right delay-2">
+            <a href="javascript:void(0)" class="btn btn--white">Learn more</a>
+          </div>
+        </div>
+
+      </div>
+     </section>
+
+
+     <!-- RESERVE STORE -->
+      <section class="reserve-store">
+        <div class="inner">
+
+          <div class="medal">
+            <div class="front">
+              <img src="./images/reserve_store_medal_front.png" alt="" />
+            </div>
+            <div class="back">
+              <img src="./images/reserve_store_medal_back.png" alt="" />
+              <a href="javascript:void(0)" class="btn">Store Guide</a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- FIND THE STORE -->
+       <section class="find-store scroll-spy">
+        <div class="inner">
+
+          <img src="./images/find_store_texture1.png" alt="" class="texture1" />
+          <img src="./images/find_store_texture2.png" alt="" class="texture2" />
+          <img src="./images/find_store_picture1.jpg" alt="" class="picture picture1 back-to-position to-right delay-0" />
+          <img src="./images/find_store_picture2.jpg" alt="" class="picture picture2 back-to-position to-right delay-1" />
+
+          <div class="text-group">
+            <img src="./images/find_store_text1.png" alt="" class="title back-to-position to-left delay-0" />
+            <img src="./images/find_store_text2.png" alt="" class="description back-to-position to-left delay-1" />
+            <div class="more back-to-position to-left delay-2">
+              <a href="javascripte:void(0)" class="btn">Find Store</a>
+            </div>
+          </div>
+
+        </div>
+       </section>
+
+
+       <!-- AWARDS -->
+        <section class="awards">
+          <div class="inner">
+
+            <div class="swiper-container">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide1.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide2.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide3.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide4.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide5.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide6.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide7.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide8.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide9.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="./images/awards_slide10.jpg" alt="" />
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-prev">
+              <span class="material-icons">arrow_back</span>
+            </div>
+            <div class="swiper-next">
+              <span class="material-icons">arrow_forward</span>
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- FOOTER -->
+         <footer>
+          <div class="inner">
+
+            <ul class="menu">
+              <li><a href="javascript:void(0)" class="green">Privacy Policy</a></li>
+              <li><a href="javascript:void(0)">Video Surveillance Policy</a></li>
+              <li><a href="javascript:void(0)">Website Terms of Use</a></li>
+              <li><a href="javascript:void(0)">Location Information Terms of Use</a></li>
+              <li><a href="javascript:void(0)">Starbucks Card Terms & Conditions</a></li>
+              <li><a href="javascript:void(0)">Ethics & Compliance Hotline</a></li>
+            </ul>
+
+            <div class="btn-group">
+              <a href="javascript:void(0)" class="btn btn--white">Directions</a>
+              <a href="javascript:void(0)" class="btn btn--white">New Store Proposal</a>
+              <a href="javascript:void(0)" class="btn btn--white">Site Map</a>
+            </div>
+
+            <div class="info">
+              <span>Business Registration Number 201-81-21515</span>
+              <span>Starbucks Coffee Korea Co., Ltd. | CEO : Less Seok-Koo</span>
+              <span>TEL : 02-3015-1100 / FAX : 02-3015-1106</span>
+              <span>Personal Information Manager : Kang Ki-Won</span>
+            </div>
+
+            <p class="copyright">
+              &copy; <span class="this-year"></span> Starbucks Coffee Company. All Rights Reserved.
+            </p>
+            <img src="./images/starbucks_logo_only_text.png" alt="" class="logo" />
+
+          </div>
+         </footer>
+
+
+         <div id="to-top">
+          <div class="material-icons">arrow_upward</div>
+         </div>
+
+</body>
+</html>
